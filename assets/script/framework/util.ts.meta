@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "79f3d114-4c8a-4c71-bd7c-69980fe07acc",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/framework/util.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

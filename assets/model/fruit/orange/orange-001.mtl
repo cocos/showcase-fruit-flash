@@ -1,0 +1,61 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "f05138ce-35a3-4932-8597-081801843515",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_INSTANCING": true,
+      "USE_ALBEDO_MAP": true
+    },
+    {},
+    {}
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    },
+    {},
+    {}
+  ],
+  "_props": [
+    {
+      "occlusion": 0.09999999999999998,
+      "roughness": 0.7,
+      "highlightColor": {
+        "__type__": "cc.Color",
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "Fresnelcol": {
+        "__type__": "cc.Color",
+        "r": 255,
+        "g": 228,
+        "b": 109,
+        "a": 79
+      },
+      "_fresnelBase": -0.1,
+      "_fresnelIndensity": 4,
+      "metallic": 0.2,
+      "mainTexture": {
+        "__uuid__": "0359796e-a6c1-4c66-be38-2e1a2aadd378@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      }
+    },
+    {},
+    {}
+  ]
+}

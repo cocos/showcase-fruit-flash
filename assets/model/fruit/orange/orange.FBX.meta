@@ -1,0 +1,173 @@
+{
+  "ver": "2.3.8",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1d305c36-4de9-4e0e-af04-9577a3081af5",
+  "files": [],
+  "subMetas": {
+    "24161": {
+      "importer": "gltf-embeded-image",
+      "uuid": "1d305c36-4de9-4e0e-af04-9577a3081af5@24161",
+      "displayName": "",
+      "id": "24161",
+      "name": "orange.jpg.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "deaaf": {
+      "importer": "gltf-mesh",
+      "uuid": "1d305c36-4de9-4e0e-af04-9577a3081af5@deaaf",
+      "displayName": "",
+      "id": "deaaf",
+      "name": "orange.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0739d": {
+      "importer": "gltf-mesh",
+      "uuid": "1d305c36-4de9-4e0e-af04-9577a3081af5@0739d",
+      "displayName": "",
+      "id": "0739d",
+      "name": "orange01.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4f1de": {
+      "importer": "gltf-mesh",
+      "uuid": "1d305c36-4de9-4e0e-af04-9577a3081af5@4f1de",
+      "displayName": "",
+      "id": "4f1de",
+      "name": "orange02.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bd92b": {
+      "importer": "texture",
+      "uuid": "1d305c36-4de9-4e0e-af04-9577a3081af5@bd92b",
+      "displayName": "",
+      "id": "bd92b",
+      "name": "orange.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "1d305c36-4de9-4e0e-af04-9577a3081af5@24161"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "09d3f": {
+      "importer": "gltf-scene",
+      "uuid": "1d305c36-4de9-4e0e-af04-9577a3081af5@09d3f",
+      "displayName": "",
+      "id": "09d3f",
+      "name": "orange.prefab",
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "gltfIndex": 0
+      }
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "orange.jpg",
+        "uri": "1d305c36-4de9-4e0e-af04-9577a3081af5@24161"
+      }
+    ],
+    "legacyFbxImporter": true,
+    "dumpMaterials": true,
+    "materialDumpDir": "db://assets/model/fruit/orange",
+    "redirect": "1d305c36-4de9-4e0e-af04-9577a3081af5@09d3f",
+    "assetFinder": {
+      "meshes": [
+        "1d305c36-4de9-4e0e-af04-9577a3081af5@deaaf",
+        "1d305c36-4de9-4e0e-af04-9577a3081af5@0739d",
+        "1d305c36-4de9-4e0e-af04-9577a3081af5@4f1de"
+      ],
+      "skeletons": [],
+      "textures": [
+        "1d305c36-4de9-4e0e-af04-9577a3081af5@bd92b"
+      ],
+      "materials": [
+        "6fa6d9af-a0d3-4d41-b75f-aeb015c01860"
+      ],
+      "scenes": [
+        "1d305c36-4de9-4e0e-af04-9577a3081af5@09d3f"
+      ]
+    },
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
+  }
+}

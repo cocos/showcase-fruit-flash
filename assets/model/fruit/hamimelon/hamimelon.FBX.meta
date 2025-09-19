@@ -1,0 +1,154 @@
+{
+  "ver": "2.3.8",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "363f6298-b176-4ffd-978e-98731b3fef13",
+  "files": [],
+  "subMetas": {
+    "8fb7d": {
+      "importer": "gltf-mesh",
+      "uuid": "363f6298-b176-4ffd-978e-98731b3fef13@8fb7d",
+      "displayName": "",
+      "id": "8fb7d",
+      "name": "hamimelon.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 702
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e655b": {
+      "importer": "gltf-mesh",
+      "uuid": "363f6298-b176-4ffd-978e-98731b3fef13@e655b",
+      "displayName": "",
+      "id": "e655b",
+      "name": "hamimelon01.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 288
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "689b7": {
+      "importer": "gltf-mesh",
+      "uuid": "363f6298-b176-4ffd-978e-98731b3fef13@689b7",
+      "displayName": "",
+      "id": "689b7",
+      "name": "hamimelon02.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 462
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c7c38": {
+      "importer": "texture",
+      "uuid": "363f6298-b176-4ffd-978e-98731b3fef13@c7c38",
+      "displayName": "",
+      "id": "c7c38",
+      "name": "hamimelon.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": false,
+        "imageUuidOrDatabaseUri": "db://assets/model/fruit/hamimelon/hamimelon.jpg"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4085d": {
+      "importer": "gltf-scene",
+      "uuid": "363f6298-b176-4ffd-978e-98731b3fef13@4085d",
+      "displayName": "",
+      "id": "4085d",
+      "name": "hamimelon.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "hamimelon",
+        "uri": "db://assets/model/fruit/hamimelon/hamimelon.jpg"
+      }
+    ],
+    "legacyFbxImporter": true,
+    "dumpMaterials": true,
+    "disableMeshSplit": true,
+    "materialDumpDir": "db://assets/model/fruit/hamimelon",
+    "redirect": "363f6298-b176-4ffd-978e-98731b3fef13@4085d",
+    "assetFinder": {
+      "meshes": [
+        "363f6298-b176-4ffd-978e-98731b3fef13@8fb7d",
+        "363f6298-b176-4ffd-978e-98731b3fef13@e655b",
+        "363f6298-b176-4ffd-978e-98731b3fef13@689b7"
+      ],
+      "skeletons": [],
+      "textures": [
+        "363f6298-b176-4ffd-978e-98731b3fef13@c7c38"
+      ],
+      "materials": [
+        "63f3abdf-461a-4842-97a1-65862c7e3708"
+      ],
+      "scenes": [
+        "363f6298-b176-4ffd-978e-98731b3fef13@4085d"
+      ]
+    },
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,161 @@
+// Effect Syntax Guide: https://github.com/cocos-creator/docs-3d/blob/master/zh/material-system/effect-syntax.md
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: unlit-vs # builtin header
+      frag: unlit-fs:frag
+      properties: &props
+        depthGradientShallow:      { value: [0.325, 0.807, 0.971, 0.725], editor: { type: color, parent: USE_WATER_COLOR }}
+        depthGradientDeep:      { value: [0.086, 0.407, 1, 0.749], editor: { type: color, parent: USE_WATER_COLOR}}
+        depthMaxDistance: { value: 1.0 ,  editor: { parent: USE_WATER_COLOR }}
+
+        surfaceWaterTexture: { value: white ,  editor: { parent: USE_WATER_TEXTURE }} 
+        
+        surfaceWaterDepth: { value: white }
+        surfaceNoise: { value: white }
+        noiseTiling_Offset:      { value: [1.0, 1.0, 0.0, 0.0]  }
+
+        surfaceNoiseCutoff: { value: 0.77 }
+        surfaceNoiseScroll: { value: [0.03, 0.03, 0.0, 0.0] }
+
+        surfaceDistortion: { value: white }
+        distortionTiling_Offset:      { value: [1.0, 1.0, 0.0, 0.0]  }
+        surfaceDistortionAmount: { value: 0.27 }
+
+        foamColor:      { value: [1.0,1.0,1.0,1.0], editor: { type: color } }
+        foamMaxDistance: { value: 0.4 }
+        foamMinDistance: { value: 0.04 }
+  - name: transparent
+    passes:
+    - vert: unlit-vs
+      frag: unlit-fs:frag
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one_minus_src_alpha
+          # blendSrcAlpha: src_alpha
+          # blendDstAlpha: one_minus_src_alpha
+      properties: *props
+}%
+
+CCProgram unlit-vs %{
+  precision highp float;
+  #include <legacy/input-standard>
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/decode-base>
+  #include <legacy/local-batch>
+  #include <legacy/input-standard>
+  #include <legacy/fog-vs>
+  #include <legacy/shadow-map-vs>
+
+  out vec2 v_uv;
+  out vec4 v_position;
+  out vec2 v_noiseUV;
+  out vec2 v_distortUV;
+  out vec3 v_viewNormal;
+  out vec4 v_projPos;
+
+  uniform Constant {
+    vec4 noiseTiling_Offset;
+    vec4 distortionTiling_Offset;
+    float projectionParamsX;
+  };
+
+  void main () {
+    StandardVertInput In;
+    CCVertInput(In);
+
+    mat4 matWorld, matWorldIT;
+    CCGetWorldMatrixFull(matWorld, matWorldIT);
+    v_position = matWorld * In.position;
+
+    v_noiseUV = a_texCoord.xy * noiseTiling_Offset.xy + noiseTiling_Offset.zw;
+    v_distortUV = a_texCoord.xy * distortionTiling_Offset.xy + distortionTiling_Offset.zw;
+    vec3 normal = In.normal;
+    vec3 worldNormal = normalize((matWorldIT * vec4(normal, 0.0)).xyz);
+    v_viewNormal = normalize((cc_matView * vec4(worldNormal, 0.0)).xyz);
+    v_projPos = cc_matProj * cc_matView * v_position;
+    v_uv = a_texCoord;
+
+    gl_Position = cc_matProj * cc_matView * matWorld * In.position;
+  }
+}%
+
+CCProgram unlit-fs %{
+  precision highp float;
+  #include <legacy/output>
+  #include <legacy/fog-fs>
+
+  in vec2 v_distortUV;
+  in vec2 v_noiseUV;
+  in vec4 v_projPos;
+  in vec3 v_viewNormal;
+  in vec2 v_uv;
+  uniform sampler2D surfaceNoise;
+  uniform sampler2D surfaceDistortion;
+  uniform sampler2D sl_depthTexture;
+  uniform sampler2D surfaceWaterDepth;
+  uniform sampler2D surfaceWaterTexture;
+
+  uniform FsConstant {
+    vec4 surfaceNoiseScroll;
+    vec4 foamColor;
+    vec4 depthGradientShallow;
+    vec4 depthGradientDeep;
+    float depthMaxDistance;
+    float surfaceNoiseCutoff;
+    float surfaceDistortionAmount;
+    float foamMaxDistance;
+    float foamMinDistance;
+  };
+
+  vec4 alphaBlend(vec4 top, vec4 bottom)
+  {
+    vec3 color = (top.rgb * top.a) + (bottom.rgb * (1. - top.a));
+    float alpha = top.a + bottom.a * (1. - top.a);
+    return vec4(color, alpha);
+  }
+
+
+  float unpackRGBAToDepth(vec4 color) {
+    return dot(color, vec4(1.0, 1.0 / 255.0, 1.0 / 65025.0, 1.0 / 160581375.0));
+  }
+
+  vec4 frag () {
+    vec2 depthUv = (v_projPos.xy / v_projPos.w) * 0.5 + 0.5;
+    float sceneDepth = unpackRGBAToDepth(texture(sl_depthTexture, depthUv)) * 10000.;
+    float waterDepth = texture(surfaceWaterDepth, v_uv).r;
+    vec4 waterColor;
+    #if USE_WATER_COLOR
+      float depth = clamp(waterDepth / depthMaxDistance, 0., 1.);
+      waterColor = mix(depthGradientShallow, depthGradientDeep, depth);
+    #elif USE_WATER_TEXTURE
+      waterColor = texture(surfaceWaterTexture, v_uv);
+    #endif
+
+    vec2 distortSample = (texture(surfaceDistortion, v_distortUV).xy * 2.0 - 1.0) * surfaceDistortionAmount;
+
+    vec2 noiseUV = vec2((v_noiseUV.x + cc_time.x * surfaceNoiseScroll.x) + distortSample.x, (v_noiseUV.y + cc_time.x * surfaceNoiseScroll.y) + distortSample.y);
+
+    float surfaceNoiseSample = texture(surfaceNoise, noiseUV).r;  
+
+
+    vec3 existingNormal = texture(sl_depthTexture, depthUv).xyz;
+
+    float normalDot = clamp(dot(existingNormal, v_viewNormal), 0., 1.);
+    float foamDistance = mix(foamMaxDistance, foamMinDistance, normalDot);
+
+    float foamDepthDifference01 = clamp(1. - waterDepth / foamDistance, 0., 1.);
+    float surfaceNoiseCutoff1 = foamDepthDifference01 * surfaceNoiseCutoff;         
+    float surfaceNoise = smoothstep(surfaceNoiseCutoff1 - 0.01, surfaceNoiseCutoff1 + 0.01, surfaceNoiseSample);
+
+    vec4 surfaceNoiseColor = foamColor;
+    surfaceNoiseColor.a *= surfaceNoise;
+    //return waterColor;
+    return alphaBlend(surfaceNoiseColor, waterColor);
+    //return vec4(waterDepth, waterDepth, waterDepth, 1);
+  }
+}%

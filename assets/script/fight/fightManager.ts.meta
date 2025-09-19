@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "a324a6cb-643d-4aef-9806-51774796c357",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/fight/fightManager.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

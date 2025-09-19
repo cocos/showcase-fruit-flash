@@ -1,0 +1,85 @@
+{
+  "ver": "2.3.8",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "868d0726-c706-4744-b9a3-ed6088ad32ef",
+  "files": [],
+  "subMetas": {
+    "a7548": {
+      "importer": "gltf-mesh",
+      "uuid": "868d0726-c706-4744-b9a3-ed6088ad32ef@a7548",
+      "displayName": "",
+      "id": "a7548",
+      "name": "superBomb.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 32
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "586d5": {
+      "importer": "gltf-scene",
+      "uuid": "868d0726-c706-4744-b9a3-ed6088ad32ef@586d5",
+      "displayName": "",
+      "id": "586d5",
+      "name": "superBomb01.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "legacyFbxImporter": true,
+    "dumpMaterials": true,
+    "materialDumpDir": "db://assets/effect/superBomb",
+    "redirect": "868d0726-c706-4744-b9a3-ed6088ad32ef@586d5",
+    "assetFinder": {
+      "meshes": [
+        "868d0726-c706-4744-b9a3-ed6088ad32ef@a7548"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9e010af9-9929-4f59-9d69-784d60403e5b"
+      ],
+      "scenes": [
+        "868d0726-c706-4744-b9a3-ed6088ad32ef@586d5"
+      ]
+    },
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
+  }
+}

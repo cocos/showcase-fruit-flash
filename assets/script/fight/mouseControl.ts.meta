@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "8925b995-811a-424b-87b7-1393d310b2d9",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/fight/mouseControl.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

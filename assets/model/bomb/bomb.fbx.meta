@@ -1,0 +1,136 @@
+{
+  "ver": "2.3.8",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "17cefbe9-97fa-4c4f-976b-54028380eace",
+  "files": [],
+  "subMetas": {
+    "45f53": {
+      "importer": "gltf-mesh",
+      "uuid": "17cefbe9-97fa-4c4f-976b-54028380eace@45f53",
+      "displayName": "",
+      "id": "45f53",
+      "name": "bomb.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 832
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1590f": {
+      "importer": "gltf-embeded-image",
+      "uuid": "17cefbe9-97fa-4c4f-976b-54028380eace@1590f",
+      "displayName": "",
+      "id": "1590f",
+      "name": "bomb.jpg.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aa371": {
+      "importer": "texture",
+      "uuid": "17cefbe9-97fa-4c4f-976b-54028380eace@aa371",
+      "displayName": "",
+      "id": "aa371",
+      "name": "bomb.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "17cefbe9-97fa-4c4f-976b-54028380eace@1590f"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6f3f1": {
+      "importer": "gltf-scene",
+      "uuid": "17cefbe9-97fa-4c4f-976b-54028380eace@6f3f1",
+      "displayName": "",
+      "id": "6f3f1",
+      "name": "bomb.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "bomb.jpg",
+        "uri": "17cefbe9-97fa-4c4f-976b-54028380eace@1590f"
+      }
+    ],
+    "legacyFbxImporter": true,
+    "dumpMaterials": true,
+    "disableMeshSplit": true,
+    "materialDumpDir": "db://assets/model/bomb",
+    "redirect": "17cefbe9-97fa-4c4f-976b-54028380eace@6f3f1",
+    "assetFinder": {
+      "meshes": [
+        "17cefbe9-97fa-4c4f-976b-54028380eace@45f53"
+      ],
+      "skeletons": [],
+      "textures": [
+        "17cefbe9-97fa-4c4f-976b-54028380eace@aa371"
+      ],
+      "materials": [
+        "5398724b-430d-4777-b707-c98929d9f164"
+      ],
+      "scenes": [
+        "17cefbe9-97fa-4c4f-976b-54028380eace@6f3f1"
+      ]
+    },
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "de0e858b-a953-4dbf-ab3c-ea7c2d4c7517",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/framework/audioManager.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "cb40e08a-0cf2-4c88-a0f2-5e45ce0a6377",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/framework/uiManager.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

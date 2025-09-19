@@ -1,0 +1,40 @@
+{
+  "__version__": "1.0.5",
+  "general": {
+    "designResolution": {
+      "width": 1280,
+      "height": 720,
+      "fitWidth": false,
+      "fitHeight": true
+    }
+  },
+  "physics": {
+    "gravity": {
+      "y": -1
+    },
+    "defaultMaterial": "f5c0c267-8454-46df-8a59-f68b9a7b94c7",
+    "collisionMatrix": {
+      "0": 0
+    }
+  },
+  "layer": [
+    {
+      "name": "canvas_19",
+      "value": 524288
+    },
+    {
+      "name": "line",
+      "value": 262144
+    },
+    {
+      "name": "bg",
+      "value": 131072
+    }
+  ],
+  "custom_joint_texture_layouts": [],
+  "fbx": {
+    "legacyFbxImporter": {
+      "visible": true
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "ae83a571-2f7f-4f9d-976b-3bdd3e2e2c19",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/framework/resourceUtil.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

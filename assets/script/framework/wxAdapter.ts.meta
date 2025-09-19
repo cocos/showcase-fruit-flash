@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "1610c4a0-7827-4d39-ad46-3f8ff954ecfe",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/framework/wxAdapter.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

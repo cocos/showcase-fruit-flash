@@ -1,0 +1,124 @@
+{
+  "ver": "2.3.8",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d723d002-5344-421f-acda-768b75aafecf",
+  "files": [],
+  "subMetas": {
+    "73535": {
+      "importer": "gltf-mesh",
+      "uuid": "d723d002-5344-421f-acda-768b75aafecf@73535",
+      "displayName": "",
+      "id": "73535",
+      "name": "durian02.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 460
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2dc13": {
+      "importer": "gltf-mesh",
+      "uuid": "d723d002-5344-421f-acda-768b75aafecf@2dc13",
+      "displayName": "",
+      "id": "2dc13",
+      "name": "durian01.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 420
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0bedf": {
+      "importer": "gltf-mesh",
+      "uuid": "d723d002-5344-421f-acda-768b75aafecf@0bedf",
+      "displayName": "",
+      "id": "0bedf",
+      "name": "durian.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 800
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "871f5": {
+      "importer": "gltf-scene",
+      "uuid": "d723d002-5344-421f-acda-768b75aafecf@871f5",
+      "displayName": "",
+      "id": "871f5",
+      "name": "durian.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "legacyFbxImporter": true,
+    "dumpMaterials": true,
+    "disableMeshSplit": true,
+    "materialDumpDir": "db://assets/model/fruit/durian",
+    "redirect": "d723d002-5344-421f-acda-768b75aafecf@871f5",
+    "assetFinder": {
+      "meshes": [
+        "d723d002-5344-421f-acda-768b75aafecf@2dc13",
+        "d723d002-5344-421f-acda-768b75aafecf@73535",
+        "d723d002-5344-421f-acda-768b75aafecf@0bedf"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "eda2dbad-abe0-42ca-a8ef-3697ebcf4772"
+      ],
+      "scenes": [
+        "d723d002-5344-421f-acda-768b75aafecf@871f5"
+      ]
+    },
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
+  }
+}
