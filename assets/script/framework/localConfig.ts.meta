@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "967c12dc-4f88-45b4-867f-94ecad96ec44",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/framework/localConfig.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

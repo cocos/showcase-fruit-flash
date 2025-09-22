@@ -1,0 +1,85 @@
+{
+  "ver": "2.3.8",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7d80b436-0b86-4f0f-abf2-dd4cd96b9dfb",
+  "files": [],
+  "subMetas": {
+    "8d498": {
+      "importer": "gltf-mesh",
+      "uuid": "7d80b436-0b86-4f0f-abf2-dd4cd96b9dfb@8d498",
+      "displayName": "",
+      "id": "8d498",
+      "name": "superCut.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 6
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3caaf": {
+      "importer": "gltf-scene",
+      "uuid": "7d80b436-0b86-4f0f-abf2-dd4cd96b9dfb@3caaf",
+      "displayName": "",
+      "id": "3caaf",
+      "name": "superCut.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "legacyFbxImporter": true,
+    "dumpMaterials": true,
+    "materialDumpDir": "db://assets/effect/superCut",
+    "redirect": "7d80b436-0b86-4f0f-abf2-dd4cd96b9dfb@3caaf",
+    "assetFinder": {
+      "meshes": [
+        "7d80b436-0b86-4f0f-abf2-dd4cd96b9dfb@8d498"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2a8c9ebb-6ea0-448b-9df0-39aaf6e1d0cb"
+      ],
+      "scenes": [
+        "7d80b436-0b86-4f0f-abf2-dd4cd96b9dfb@3caaf"
+      ]
+    },
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
+  }
+}

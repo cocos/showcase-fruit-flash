@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "56aa71ac-45fd-4729-904c-44759bae953c",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/framework/constant.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

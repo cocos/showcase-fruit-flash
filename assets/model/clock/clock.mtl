@@ -1,0 +1,90 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "f05138ce-35a3-4932-8597-081801843515",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": "0",
+  "_defines": [
+    {
+      "USE_INSTANCING": true,
+      "USE_ALBEDO_MAP": true,
+      "ALPHA_TEST_CHANNEL": "r"
+    },
+    {},
+    {}
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    },
+    {},
+    {}
+  ],
+  "_props": [
+    {
+      "mainColor": {
+        "__type__": "cc.Color",
+        "r": 233,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "albedoScale": {
+        "__type__": "cc.Vec3",
+        "x": 0.587999999523163,
+        "y": 0.587999999523163,
+        "z": 0.587999999523163
+      },
+      "occlusion": 0.4,
+      "roughness": 0.3,
+      "highlightColor": {
+        "__type__": "cc.Color",
+        "r": 0,
+        "g": 1,
+        "b": 2,
+        "a": 255
+      },
+      "Fresnelcol": {
+        "__type__": "cc.Color",
+        "r": 31,
+        "g": 108,
+        "b": 133,
+        "a": 230
+      },
+      "_fresnelBase": -0.15,
+      "_fresnelScale": 3,
+      "metallic": 0.1,
+      "emissive": {
+        "__type__": "cc.Color",
+        "r": 0,
+        "g": 3,
+        "b": 3,
+        "a": 255
+      },
+      "mainTexture": {
+        "__uuid__": "ba3b9c2d-d239-42c4-81dd-1b9e54749a4f@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "metallicRoughnessMap": {
+        "__uuid__": "82e5e134-0166-42ea-8e26-e45157e0379c@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "occlusionMap": {
+        "__uuid__": "6a8ff9cd-3cc5-42c2-a3fe-1d4ec5baad70@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      }
+    },
+    {},
+    {}
+  ]
+}

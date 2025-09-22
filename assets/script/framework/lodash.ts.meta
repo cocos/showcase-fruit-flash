@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "73cbc88a-b016-4d2a-8355-2367d1addc38",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/framework/lodash.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

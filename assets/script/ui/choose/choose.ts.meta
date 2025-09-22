@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "4daa42e7-2cc6-49f7-bff8-eab3c6ad5a48",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/ui/choose/choose.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

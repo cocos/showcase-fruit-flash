@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "c54afb21-f4c9-44f3-b91e-5407580704d5",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/ui/settlement/settlement.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

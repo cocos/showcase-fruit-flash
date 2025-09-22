@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "a40a7228-3fdf-4142-99cb-d551e22e97f1",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/ui/common/fightTip.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "ver": "2.3.8",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ea5ffb66-4f34-411e-9610-bca11fa4d0fe",
+  "files": [],
+  "subMetas": {
+    "d9f64": {
+      "importer": "gltf-mesh",
+      "uuid": "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@d9f64",
+      "displayName": "",
+      "id": "d9f64",
+      "name": "watermelon.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 720
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8796e": {
+      "importer": "gltf-mesh",
+      "uuid": "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@8796e",
+      "displayName": "",
+      "id": "8796e",
+      "name": "polySurface8.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 384
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0bb7d": {
+      "importer": "gltf-mesh",
+      "uuid": "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@0bb7d",
+      "displayName": "",
+      "id": "0bb7d",
+      "name": "polySurface009.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 384
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d3a11": {
+      "importer": "gltf-embeded-image",
+      "uuid": "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@d3a11",
+      "displayName": "",
+      "id": "d3a11",
+      "name": "watermelon.jpg.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e59c7": {
+      "importer": "texture",
+      "uuid": "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@e59c7",
+      "displayName": "",
+      "id": "e59c7",
+      "name": "watermelon.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@d3a11"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c1587": {
+      "importer": "gltf-scene",
+      "uuid": "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@c1587",
+      "displayName": "",
+      "id": "c1587",
+      "name": "watermelon.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "watermelon.jpg",
+        "uri": "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@d3a11"
+      }
+    ],
+    "legacyFbxImporter": true,
+    "dumpMaterials": true,
+    "materialDumpDir": "db://assets/model/fruit/watermelon",
+    "redirect": "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@c1587",
+    "assetFinder": {
+      "meshes": [
+        "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@d9f64",
+        "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@8796e",
+        "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@0bb7d"
+      ],
+      "skeletons": [],
+      "textures": [
+        "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@e59c7"
+      ],
+      "materials": [
+        "50da3033-c49e-47de-9700-8d1b8b09b58b"
+      ],
+      "scenes": [
+        "ea5ffb66-4f34-411e-9610-bca11fa4d0fe@c1587"
+      ]
+    },
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
+  }
+}

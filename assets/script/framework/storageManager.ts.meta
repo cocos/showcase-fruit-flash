@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.23",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "eee40b98-abfe-4707-8efd-79730cf72f23",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/script/framework/storageManager.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

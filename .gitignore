@@ -1,0 +1,29 @@
+#///////////////////////////
+# Cocos Creator Project
+#///////////////////////////
+library/
+temp/
+local/
+build/
+profiles/
+others/
+
+#//////////////////////////
+# NPM
+#//////////////////////////
+node_modules/
+
+#//////////////////////////
+# VSCode
+#//////////////////////////
+.vscode/
+
+.creator/
+#//////////////////////////
+# WebStorm
+#//////////////////////////
+.idea/
+native/engine/android/app/assets/
+native/engine/android/app/release
+native/engine/android/app/debug
+native/engine/android/instantapp/assets/

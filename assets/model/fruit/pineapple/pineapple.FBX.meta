@@ -1,0 +1,123 @@
+{
+  "ver": "2.3.8",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "13b5b27c-7fd8-4f76-8e63-3b602781dcd1",
+  "files": [],
+  "subMetas": {
+    "2f7c9": {
+      "importer": "gltf-mesh",
+      "uuid": "13b5b27c-7fd8-4f76-8e63-3b602781dcd1@2f7c9",
+      "displayName": "",
+      "id": "2f7c9",
+      "name": "pineapple01.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2434
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "80fd1": {
+      "importer": "gltf-mesh",
+      "uuid": "13b5b27c-7fd8-4f76-8e63-3b602781dcd1@80fd1",
+      "displayName": "",
+      "id": "80fd1",
+      "name": "pineapple02.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 604
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1d5aa": {
+      "importer": "gltf-mesh",
+      "uuid": "13b5b27c-7fd8-4f76-8e63-3b602781dcd1@1d5aa",
+      "displayName": "",
+      "id": "1d5aa",
+      "name": "pineapple.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 2922
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c2ce9": {
+      "importer": "gltf-scene",
+      "uuid": "13b5b27c-7fd8-4f76-8e63-3b602781dcd1@c2ce9",
+      "displayName": "",
+      "id": "c2ce9",
+      "name": "pineapple.prefab",
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "userData": {
+        "gltfIndex": 0
+      }
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "legacyFbxImporter": true,
+    "redirect": "13b5b27c-7fd8-4f76-8e63-3b602781dcd1@c2ce9",
+    "assetFinder": {
+      "meshes": [
+        "13b5b27c-7fd8-4f76-8e63-3b602781dcd1@2f7c9",
+        "13b5b27c-7fd8-4f76-8e63-3b602781dcd1@80fd1",
+        "13b5b27c-7fd8-4f76-8e63-3b602781dcd1@1d5aa"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0a3143f0-f497-4fd3-a1b6-65bcc5735459"
+      ],
+      "scenes": [
+        "13b5b27c-7fd8-4f76-8e63-3b602781dcd1@c2ce9"
+      ]
+    },
+    "dumpMaterials": true,
+    "materialDumpDir": "db://assets/model/fruit/pineapple",
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "ver": "2.3.8",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ece49e1c-29ad-4686-b958-788388a8dcf7",
+  "files": [],
+  "subMetas": {
+    "85094": {
+      "importer": "gltf-mesh",
+      "uuid": "ece49e1c-29ad-4686-b958-788388a8dcf7@85094",
+      "displayName": "",
+      "id": "85094",
+      "name": "clock01.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1272
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc8d2": {
+      "importer": "gltf-mesh",
+      "uuid": "ece49e1c-29ad-4686-b958-788388a8dcf7@bc8d2",
+      "displayName": "",
+      "id": "bc8d2",
+      "name": "clock02.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "09540": {
+      "importer": "gltf-mesh",
+      "uuid": "ece49e1c-29ad-4686-b958-788388a8dcf7@09540",
+      "displayName": "",
+      "id": "09540",
+      "name": "clock03.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b76ee": {
+      "importer": "gltf-scene",
+      "uuid": "ece49e1c-29ad-4686-b958-788388a8dcf7@b76ee",
+      "displayName": "",
+      "id": "b76ee",
+      "name": "clock.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "legacyFbxImporter": true,
+    "dumpMaterials": true,
+    "disableMeshSplit": true,
+    "materialDumpDir": "db://assets/model/clock",
+    "redirect": "ece49e1c-29ad-4686-b958-788388a8dcf7@b76ee",
+    "assetFinder": {
+      "meshes": [
+        "ece49e1c-29ad-4686-b958-788388a8dcf7@85094",
+        "ece49e1c-29ad-4686-b958-788388a8dcf7@bc8d2",
+        "ece49e1c-29ad-4686-b958-788388a8dcf7@09540"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c06e23ab-8782-4fac-b7ac-bc0a91263acb"
+      ],
+      "scenes": [
+        "ece49e1c-29ad-4686-b958-788388a8dcf7@b76ee"
+      ]
+    },
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
+  }
+}
